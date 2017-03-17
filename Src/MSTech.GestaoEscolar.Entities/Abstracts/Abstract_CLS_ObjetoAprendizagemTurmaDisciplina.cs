@@ -20,25 +20,25 @@ namespace MSTech.GestaoEscolar.Entities.Abstracts
     {
 		
 		/// <summary>
-		/// Propriedade tud_id.
+		/// ID da tabela TUR_TurmaDisciplina.
 		/// </summary>
 		[MSNotNullOrEmpty]
 		[DataObjectField(true, false, false)]
 		public virtual long tud_id { get; set; }
 
 		/// <summary>
-		/// Propriedade tpc_id.
-		/// </summary>
-		[MSNotNullOrEmpty]
-		[DataObjectField(true, false, false)]
-		public virtual int tpc_id { get; set; }
-
-		/// <summary>
-		/// Propriedade oap_id.
+		/// ID da tabela ACA_ObjetoAprendizagem.
 		/// </summary>
 		[MSNotNullOrEmpty]
 		[DataObjectField(true, false, false)]
 		public virtual int oap_id { get; set; }
+
+		/// <summary>
+		/// ID da tabela ACA_TipoPeriodoCalendario.
+		/// </summary>
+		[MSNotNullOrEmpty]
+		[DataObjectField(true, false, false)]
+		public virtual int tpc_id { get; set; }
 
     }
 }
