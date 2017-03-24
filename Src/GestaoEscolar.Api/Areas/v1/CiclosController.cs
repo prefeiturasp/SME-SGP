@@ -28,30 +28,24 @@ namespace GestaoEscolar.Api.Areas.v1
         /// <returns>Retorna uma lista de ciclos</returns>
         [Route("Anual")]
         [ResponseType(typeof(List<jsonObject>))]
-        [ResponseCodes(HttpStatusCode.OK, HttpStatusCode.NotFound, HttpStatusCode.InternalServerError, HttpStatusCode.Unauthorized)]
+        [ResponseCodes(HttpStatusCode.OK, HttpStatusCode.InternalServerError, HttpStatusCode.Unauthorized)]
         public HttpResponseMessage GetCiclos(int cursoId, int curriculoId)
         {
             try
             {
                 var lst = ACA_TipoCicloBO.SelecionaCicloPorCursoCurriculo(cursoId, curriculoId, ApplicationWEB.AppMinutosCacheLongo);
-
-                if (lst.Count > 0)
-                {
-                    return Request.CreateResponse(HttpStatusCode.OK,
-                            lst.Select(p => new Curso {
-                                    id = p.tci_id,
-                                    text = p.tci_nome })
-                            );
-                }
-                else
-                    return Request.CreateResponse(HttpStatusCode.NotFound, "");
+                return Request.CreateResponse(HttpStatusCode.OK,
+                        lst.Select(p => new Curso
+                        {
+                            id = p.tci_id,
+                            text = p.tci_nome
+                        })
+                        );
             }
             catch (Exception ex)
             {
                 return Request.CreateResponse(HttpStatusCode.InternalServerError, ex);
             }
-
         }
-
     }
 }
