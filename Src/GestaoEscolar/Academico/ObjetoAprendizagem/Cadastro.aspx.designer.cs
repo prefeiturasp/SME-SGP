@@ -180,9 +180,9 @@ namespace GestaoEscolar.Academico.ObjetoAprendizagem {
         /// <remarks>
         /// Auto-generated property.
         /// </remarks>
-        public new GestaoEscolar.Academico.ObjetoAprendizagem.Busca PreviousPage {
+        public new GestaoEscolar.Academico.ObjetoAprendizagem.CadastroEixo PreviousPage {
             get {
-                return ((GestaoEscolar.Academico.ObjetoAprendizagem.Busca)(base.PreviousPage));
+                return ((GestaoEscolar.Academico.ObjetoAprendizagem.CadastroEixo)(base.PreviousPage));
             }
         }
     }
