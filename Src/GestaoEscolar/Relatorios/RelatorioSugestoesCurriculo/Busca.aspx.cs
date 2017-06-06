@@ -68,6 +68,7 @@ namespace GestaoEscolar.Relatorios.RelatorioSugestoesCurriculo
             UCComboTipoDisciplina1.CarregarTipoDisciplina();
             txtDataInicio.Text = "";
             txtDataFim.Text = "";
+            updFiltros.Update();
         }
 
         /// <summary>
