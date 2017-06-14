@@ -31,31 +31,22 @@ namespace GestaoEscolar.Configuracao.Questionario {
         protected global::System.Web.UI.WebControls.Label _lblMessage;
         
         /// <summary>
-        /// ValidationSummary1 control.
+        /// ValidationSummary control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.ValidationSummary ValidationSummary1;
+        protected global::System.Web.UI.WebControls.ValidationSummary ValidationSummary;
         
         /// <summary>
-        /// UCCamposObrigatorios1 control.
+        /// UCCamposObrigatorios control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::WebControls_Mensagens_UCCamposObrigatorios UCCamposObrigatorios1;
-        
-        /// <summary>
-        /// _updQuestionario control.
-        /// </summary>
-        /// <remarks>
-        /// Auto-generated field.
-        /// To modify move field declaration from designer file to code-behind file.
-        /// </remarks>
-        protected global::System.Web.UI.UpdatePanel _updQuestionario;
+        protected global::WebControls_Mensagens_UCCamposObrigatorios UCCamposObrigatorios;
         
         /// <summary>
         /// UCLoader1 control.
@@ -94,21 +85,33 @@ namespace GestaoEscolar.Configuracao.Questionario {
         protected global::System.Web.UI.WebControls.RequiredFieldValidator _rfvTitulo;
         
         /// <summary>
-        /// _grvQuestionario control.
+        /// _btnSalvar control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.GridView _grvQuestionario;
+        protected global::System.Web.UI.WebControls.Button _btnSalvar;
         
         /// <summary>
-        /// _btnNovo control.
+        /// _btnCancelar control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.Button _btnNovo;
+        protected global::System.Web.UI.WebControls.Button _btnCancelar;
+        
+        /// <summary>
+        /// PreviousPage property.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated property.
+        /// </remarks>
+        public new GestaoEscolar.Configuracao.Questionario.Busca PreviousPage {
+            get {
+                return ((GestaoEscolar.Configuracao.Questionario.Busca)(base.PreviousPage));
+            }
+        }
     }
 }
