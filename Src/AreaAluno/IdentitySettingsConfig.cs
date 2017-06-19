@@ -38,7 +38,7 @@ namespace AreaAluno
             try
             {
                 //throw new System.Exception("Forcando um erro.");
-                var mappedPath = System.Web.Hosting.HostingEnvironment.MapPath("~/identitysettings.json");
+                var mappedPath = System.Web.Hosting.HostingEnvironment.MapPath("~/Configs/identitysettings.json");
                 if (!File.Exists(mappedPath))
                 {
                     Msg = "Arquivo de configuração identitysettings.json não foi localizado.";

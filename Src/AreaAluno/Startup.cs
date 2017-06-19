@@ -4,6 +4,7 @@ using Microsoft.Owin;
 using Microsoft.Owin.Security.Cookies;
 using Microsoft.Owin.Security.OpenIdConnect;
 using Owin;
+using System;
 using System.Linq;
 using System.Security.Claims;
 using System.Threading.Tasks;
@@ -86,6 +87,21 @@ namespace AreaAluno
                                 n.ProtocolMessage.IdTokenHint = id_token;
                             }
 
+                            return Task.FromResult(0);
+                        },
+                        AuthenticationFailed = context =>
+                        {
+                            if (context.Exception is OpenIdConnectProtocolInvalidNonceException)
+                            {
+                                // Handle Microsoft.IdentityModel.Protocols.OpenIdConnectProtocolInvalidNonceException:
+                                // IDX10311: RequireNonce is 'true' (default) but validationContext.Nonce is null. A nonce
+                                // cannot be validated. If you don't need to check the nonce, set
+                                // OpenIdConnectProtocolValidator.RequireNonce to 'false'.
+                                if (context.Exception.Message.Contains("IDX10311"))
+                                {
+                                    context.SkipToNextMiddleware();
+                                }
+                            }
                             return Task.FromResult(0);
                         }
                     }
