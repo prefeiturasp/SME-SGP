@@ -170,7 +170,7 @@ namespace MSTech.GestaoEscolar.DAL.Abstracts
         /// <returns>TRUE - Se entity.ParametroId > 0</returns>
         protected override bool ReceberAutoIncremento(QuerySelectStoredProcedure qs, LOG_AlertaAlunosBaixaFrequencia entity)
         {
-            return false;
+            return true;
         }
     }
 }
