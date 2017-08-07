@@ -47,7 +47,7 @@
     <EmbeddedResource Include="Scripts\V1.77.0.0\01-Schema\20170410_103143_update_version.sql" />
   </ItemGroup>
   <ItemGroup>
-    <EmbeddedResource Include="Always\updateConfigSGP.sql" />
+    <EmbeddedResource Include="Restore\updateConfigSGP.sql" />
     <EmbeddedResource Include="Always\updateSynonymSGP_Core.sql" />
     <EmbeddedResource Include="Always\updateSynonymSGP_CoreLog.sql" />
   </ItemGroup>
