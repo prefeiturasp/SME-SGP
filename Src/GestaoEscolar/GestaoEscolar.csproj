@@ -4983,7 +4983,7 @@
     <Content Include="Academico\Aluno\CapturaFoto\imagem.ashx" />
     <Content Include="Report.ashx" />
     <Content Include="WebControls\ParametroFormacaoTurmas\UCParametroFormacaoTurmas.ascx" />
-    <Content Include="SAML\samlcert.pfx" />
+    <Content Include="SAML\samlcert.pfx" Condition="Exists('SAML\samlcert.pfx')" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\MSQuartz.Core\MSQuartz.Core.csproj">

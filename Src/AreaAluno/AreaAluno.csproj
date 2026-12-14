@@ -567,7 +567,7 @@
   <ItemGroup>
     <Content Include="SAML\Login.ashx" />
     <Content Include="SAML\MasterPage.master" />
-    <Content Include="SAML\samlcert.pfx" />
+    <Content Include="SAML\samlcert.pfx" Condition="Exists('SAML\samlcert.pfx')" />
     <Content Include="Logout.ashx" />
     <Content Include="Status.ashx" />
     <Content Include="MasterPageAluno.Master" />
