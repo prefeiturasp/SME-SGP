@@ -261,5 +261,5 @@ tools/**
 !build/*.targets
 !build/*.json
 
-
-
+# Certificados (não versionar)
+*.pfx
